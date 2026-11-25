@@ -1,5 +1,9 @@
 # ADS-WEB2
 
+### Encontro 14 — Autenticação e autorização
+
+- [Starter: tarefas privadas de Ana e Beto](encontro-14/starter/README.md)
+
 ### Encontro 13 — Persistência e migrações
 
 - [Lista 2 — exercícios 4, 5 e 6: migrações, persistência e atualização otimista](encontro-13/lista-02/README.md)
