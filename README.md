@@ -3,6 +3,7 @@
 ### Encontro 15 — Testes
 
 - [Teste de service: exemplo executável do caderno do aluno](encontro-15/teste-de-service/README.md)
+- [Teste HTTP: exemplo executável com Express e Supertest](encontro-15/teste-http/README.md)
 
 ### Encontro 14 — Autenticação e autorização
 
