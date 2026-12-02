@@ -1,0 +1,22 @@
+Encontro 15 — Lista 1
+Execuções verificadas com Node.js v24.18.0 (resumo da saída)
+
+$ node --test test/exercicio-02-validacao.test.js
+✔ tabela de validação do título
+  ✔ ausente
+  ✔ numérico
+  ✔ curto
+  ✔ longo
+  ✔ só espaços
+  ✔ válido
+tests 7 (inclui o teste pai); pass 7; fail 0
+
+$ node --test test/exercicio-03-http.test.js
+✔ POST devolve 201, tarefa e Location
+✔ GET de tarefa ausente devolve 404 com request ID
+✔ DELETE devolve 204 sem corpo e remove a tarefa
+✔ PATCH inválido devolve 400 com request ID e preserva a tarefa
+tests 4; pass 4; fail 0
+
+$ npm test
+tests 11; pass 11; fail 0

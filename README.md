@@ -2,6 +2,7 @@
 
 ### Encontro 15 — Testes
 
+- [Lista 1 resolvida: plano por risco, validação e contrato HTTP](encontro-15/lista-01/README.md)
 - [Teste de service: exemplo executável do caderno do aluno](encontro-15/teste-de-service/README.md)
 - [Teste HTTP: exemplo executável com Express e Supertest](encontro-15/teste-http/README.md)
 
